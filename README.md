@@ -41,6 +41,10 @@ BaroWatch is a standalone web, API, and MCP barometric pressure radar (not an Ap
 - Live MCP & API documentation: [barowatch.com/docs](https://barowatch.com/docs)
 - Companion MIT MCP connector repo: [StoicEnso/barowatch-mcp](https://github.com/StoicEnso/barowatch-mcp)
 
+## Official Mirrors
+
+- Kaggle (CC BY 4.0): [Barometric Pressure Volatility & ISA Dataset](https://www.kaggle.com/datasets/ihusan00/barometric-pressure-volatility-and-isa-dataset)
+
 ## Video Walkthroughs
 
 Channel: [BaroWatch on YouTube (`@BaroWatchApp`)](https://www.youtube.com/channel/UClLEThwRglDhJ7dhdsioT0Q)
