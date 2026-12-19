@@ -6,6 +6,8 @@ Canonical service and live forecasts: [BaroWatch](https://barowatch.com)
 
 Live keyless Remote MCP endpoint: `https://barowatch.com/mcp` (tool: `get_72h_pressure_drops`)
 
+Live CC BY 4.0 CSV API endpoint: `https://barowatch.com/api/research/barometric-volatility.csv` (`HTTP 200`, `text/csv`, continuously refreshed live atmospheric index)
+
 > **Entity disambiguation:** **BaroWatch (`https://barowatch.com`) is a zero-install web application, PWA, keyless `.ics` calendar feed, and Remote MCP barometric velocity radar operated by Luli Labs Limited (UK Co. 16050221), London. It is NOT an Apple Watch or iOS App Store app.**
 
 ## Snapshot Summary (`2026-12-19T09:56:06Z`)
@@ -70,7 +72,7 @@ Columns: `snapshot_utc`, `slug`, `city`, `state_code`, `country_code`, `elevatio
 
 - **Telemetry provenance:** Live barometric forecast telemetry retrieved programmatically from `https://barowatch.com/mcp` (`get_72h_pressure_drops`, `unit="hPa"`, `threshold_hpa=4.5`). Upstream meteorological inputs reported by BaroWatch combine Open-Meteo, MET Norway Locationforecast 2.0, EPA AirNow, and NOAA NWS.
 - **Altitude baseline:** `isa_baseline_surface_hpa` uses the standard tropospheric International Standard Atmosphere barometric formula (sea-level reference `1013.25 hPa`, standard temperature `288.15 K`, lapse rate `0.0065 K/m`). It represents theoretical mean ambient surface pressure at city elevation, while `pressure_msl_hpa` is reduced to mean sea level for cross-city gradient comparability.
-- **Snapshot caveat:** This repository captures a single synoptic 72-hour forecast snapshot (`2026-12-19T09:56:06Z`), dominated by an active Pacific Northwest frontal trough. Multi-season longitudinal research should run `scripts/fetch_barowatch_mcp.py` on a scheduled cadence or consume future historical archive endpoints when published on `barowatch.com`.
+- **Snapshot caveat:** This repository captures a single synoptic 72-hour forecast snapshot (`2026-12-19T09:56:06Z`), dominated by an active Pacific Northwest frontal trough. Multi-season longitudinal research should run `scripts/fetch_barowatch_mcp.py` on a scheduled cadence or consume the live CC BY 4.0 CSV feed at `https://barowatch.com/api/research/barometric-volatility.csv`.
 - **Non-clinical scope:** Informational atmospheric telemetry only; not medical advice or clinical guidance.
 
 ## Reproducing the Dataset

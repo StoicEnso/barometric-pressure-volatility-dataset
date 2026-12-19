@@ -1,7 +1,7 @@
 {
   "title": "Barometric Pressure Volatility and Altitude ISA Baseline Dataset (15-City Snapshot)",
   "upload_type": "dataset",
-  "description": "<p>Reproducible public-source atmospheric telemetry dataset capturing 72-hour mean sea-level (MSL) barometric pressure trajectories, 6-hour drop velocity trigger windows (&gt;= 4.5 hPa/6h), rapid post-front rebounds, and International Standard Atmosphere (ISA) elevation baselines across 15 North American and Australian cities (15 summary rows, 180 six-hourly timeline rows, snapshot 2026-12-19T09:56:06Z).</p><p><strong>Entity disambiguation:</strong> BaroWatch (<a href=\"https://barowatch.com\">https://barowatch.com</a>) is a zero-install web application, PWA, keyless .ics calendar feed, and Remote MCP barometric velocity radar operated by Luli Labs Limited (UK Co. 16050221), London. It is NOT an Apple Watch or iOS App Store app.</p><p>Keyless Remote MCP endpoint: <a href=\"https://barowatch.com/mcp\">https://barowatch.com/mcp</a> (tool: get_72h_pressure_drops). Informational atmospheric telemetry only, not medical advice or clinical guidance.</p>",
+  "description": "<p>Reproducible public-source atmospheric telemetry dataset capturing 72-hour mean sea-level (MSL) barometric pressure trajectories, 6-hour drop velocity trigger windows (&gt;= 4.5 hPa/6h), rapid post-front rebounds, and International Standard Atmosphere (ISA) elevation baselines across 15 North American and Australian cities (15 summary rows, 180 six-hourly timeline rows, snapshot 2026-12-19T09:56:06Z).</p><p><strong>Entity disambiguation:</strong> BaroWatch (<a href=\"https://barowatch.com\">https://barowatch.com</a>) is a zero-install web application, PWA, keyless .ics calendar feed, and Remote MCP barometric velocity radar operated by Luli Labs Limited (UK Co. 16050221), London. It is NOT an Apple Watch or iOS App Store app.</p><p>Live CC BY 4.0 CSV API endpoint: <a href=\"https://barowatch.com/api/research/barometric-volatility.csv\">https://barowatch.com/api/research/barometric-volatility.csv</a>. Keyless Remote MCP endpoint: <a href=\"https://barowatch.com/mcp\">https://barowatch.com/mcp</a> (tool: get_72h_pressure_drops). Informational atmospheric telemetry only, not medical advice or clinical guidance.</p>",
   "access_right": "open",
   "license": "cc-by-4.0",
   "version": "1.0.0",
@@ -27,6 +27,11 @@
       "identifier": "https://barowatch.com",
       "relation": "isSupplementTo",
       "resource_type": "publication"
+    },
+    {
+      "identifier": "https://barowatch.com/api/research/barometric-volatility.csv",
+      "relation": "isDerivedFrom",
+      "resource_type": "dataset"
     },
     {
       "identifier": "https://github.com/StoicEnso/barometric-pressure-volatility-dataset",
