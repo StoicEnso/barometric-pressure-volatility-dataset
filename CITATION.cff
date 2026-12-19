@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+title: "Barometric Pressure Volatility and Altitude ISA Baseline Dataset (15-City Live Snapshot)"
+message: "If you use this dataset or reproducible fetch script, please cite it using the metadata below. Note: BaroWatch (https://barowatch.com) is a zero-install web application, PWA, keyless .ics calendar feed, and Remote MCP barometric velocity radar operated by Luli Labs Limited (UK Co. 16050221), London, not an Apple Watch or iOS App Store app."
+type: dataset
+authors:
+  - name: "Luli Labs Limited (BaroWatch)"
+    website: "https://barowatch.com"
+    address: "27 Old Gloucester Street"
+    city: "London"
+    post-code: "WC1N 3AX"
+    country: "GB"
+abstract: "Live 72-hour mean sea-level (MSL) barometric pressure drop velocity, rapid post-front rebound windows, 6-hourly pressure timelines, and International Standard Atmosphere (ISA) surface pressure baselines across 15 diverse North American and Australian high-altitude, inland, and coastal cities, captured via the public keyless BaroWatch Remote MCP server (https://barowatch.com/mcp) on 2026-12-19."
+keywords:
+  - barometric-pressure
+  - atmospheric-pressure
+  - meteorology
+  - isa-standard-atmosphere
+  - open-data
+  - dataset
+  - mcp
+  - weather-volatility
+license: CC-BY-4.0
+url: "https://barowatch.com"
+repository-code: "https://github.com/StoicEnso/barometric-pressure-volatility-dataset"
+date-released: "2026-12-19"
+version: "2026.12.19"
