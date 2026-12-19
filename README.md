@@ -1,14 +1,34 @@
 # Barometric Pressure Volatility and Altitude ISA Baseline Dataset
 
-Reproducible public-source atmospheric telemetry dataset capturing 72-hour mean sea-level (MSL) barometric pressure trajectories, 6-hour drop velocity trigger windows (`>= 4.5 hPa/6h`), rapid post-front rebounds, and International Standard Atmosphere (ISA) elevation baselines across 15 diverse North American and Australian cities (`2026-12-19T09:56:06Z` live snapshot).
+![26-City ISA Elevation and Barometric Baseline Offset](charts/barowatch-26-city-isa-pressure-offset-1200x675.png)
+
+Reproducible public-source atmospheric telemetry dataset capturing 72-hour mean sea-level (MSL) barometric pressure trajectories, 6-hour drop velocity trigger windows (`>= 4.5 hPa/6h`), rapid post-front rebounds, and International Standard Atmosphere (ISA) elevation baselines for migraine and weather-sensitivity monitoring. The archived CSV snapshot in `data/` covers 15 North American and Australian cities (`2026-12-19T09:56:06Z`), while the live web volatility index at [barowatch.com/research/barometric-volatility-index](https://barowatch.com/research/barometric-volatility-index) tracks all **26 benchmark cities** across the US, Canada, Australia, the UK, and Europe.
 
 Canonical service and live forecasts: [BaroWatch](https://barowatch.com)
 
+Live 26-city volatility index: [Barometric Volatility Index](https://barowatch.com/research/barometric-volatility-index)
+
 Live keyless Remote MCP endpoint: `https://barowatch.com/mcp` (tool: `get_72h_pressure_drops`)
+
+Google A2A Agent Card (live JSON): `https://barowatch.com/.well-known/agent.json`
+
+Live keyless `.ics` calendar feeds: `https://barowatch.com/api/calendar/{country}/{slug}.ics` (example: [Calgary](https://barowatch.com/api/calendar/ca/calgary-ab.ics), [Denver](https://barowatch.com/api/calendar/us/denver-co.ics), [Sydney](https://barowatch.com/api/calendar/au/sydney-nsw.ics), [London](https://barowatch.com/api/calendar/gb/london.ics))
 
 Live CC BY 4.0 CSV API endpoint: `https://barowatch.com/api/research/barometric-volatility.csv` (`HTTP 200`, `text/csv`, continuously refreshed live atmospheric index)
 
 > **Entity disambiguation:** **BaroWatch (`https://barowatch.com`) is a zero-install web application, PWA, keyless `.ics` calendar feed, and Remote MCP barometric velocity radar operated by Luli Labs Limited (UK Co. 16050221), London. It is NOT an Apple Watch or iOS App Store app.**
+
+## Live 26-City Coverage Highlight (`v1.1.0`)
+
+The live volatility index at `https://barowatch.com/research/barometric-volatility-index` expands ISA elevation baseline coverage to **26 cities** across 5 regions using the standard tropospheric hypsometric formula `1013.25 * (1 - 2.25577e-5 * elevationM)^5.25588`:
+
+- **Canada (4 cities):** Calgary, AB (`1,042 m` / `894.2 hPa`, [city study](https://barowatch.com/research/barometric-volatility-index/calgary-ab)), Montreal, QC (`216 m` / `987.6 hPa`), Toronto, ON (`92 m` / `1,002.2 hPa`), Vancouver, BC (`70 m` / `1,004.9 hPa`).
+- **Australia (4 cities):** Sydney, NSW (`58 m` / `1,006.3 hPa`), Perth, WA (`34 m` / `1,009.2 hPa`), Brisbane, QLD (`27 m` / `1,010.0 hPa`), Melbourne, VIC (`25 m` / `1,010.3 hPa`).
+- **United States (7 cities):** Denver, CO (`1,636 m` / `831.5 hPa`), Minneapolis, MN (`262 m` / `982.2 hPa`), Chicago, IL (`180 m` / `991.8 hPa`), Dallas, TX (`139 m` / `996.7 hPa`), New York, NY (`57 m` / `1,006.4 hPa`), Seattle, WA (`56 m` / `1,006.5 hPa`), Boston, MA (`38 m` / `1,008.7 hPa`).
+- **United Kingdom (4 cities):** Edinburgh (`66 m` / `1,005.3 hPa`), Manchester (`51 m` / `1,007.1 hPa`), Glasgow (`40 m` / `1,008.5 hPa`), London (`25 m` / `1,010.3 hPa`).
+- **Continental Europe & Ireland (7 cities):** Madrid (`667 m` / `935.6 hPa`), Zurich (`408 m` / `965.2 hPa`), Vienna (`171 m` / `992.9 hPa`), Paris (`35 m` / `1,009.1 hPa`), Berlin (`34 m` / `1,009.2 hPa`), Dublin (`20 m` / `1,010.8 hPa`), Amsterdam (`2 m` / `1,013.0 hPa`).
+
+Note: Static CSVs in `data/` preserve the original 15-city synoptic pull (`2026-12-19T09:56:06Z`). Notice also minor elevation-source differences between geocoder station metadata in the static pull and city-catalog elevations in the 26-city index.
 
 ## Snapshot Summary (`2026-12-19T09:56:06Z`)
 
@@ -57,6 +77,7 @@ Channel: [BaroWatch on YouTube (`@BaroWatchApp`)](https://www.youtube.com/channe
 
 | File | Description |
 | :- | :- |
+| `charts/barowatch-26-city-isa-pressure-offset-1200x675.png` | 26-city ISA elevation and barometric baseline offset chart (1200x675 PNG) |
 | `data/barometric-pressure-sample-2026-12-19.csv` | 15-city summary CSV with elevation, ISA surface pressure baseline, 72h drop/rebound counts, MSL pressure range, and peak velocity metrics |
 | `data/barometric-pressure-timeline-2026-12-19.csv` | 180 six-hourly MSL pressure, `delta_3h_hpa`, `delta_6h_hpa`, and risk-level rows across all 15 cities |
 | `scripts/fetch_barowatch_mcp.py` | Zero-dependency Python 3 script that re-fetches live telemetry from `https://barowatch.com/mcp` |
