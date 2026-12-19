@@ -41,6 +41,14 @@ BaroWatch is a standalone web, API, and MCP barometric pressure radar (not an Ap
 - Live MCP & API documentation: [barowatch.com/docs](https://barowatch.com/docs)
 - Companion MIT MCP connector repo: [StoicEnso/barowatch-mcp](https://github.com/StoicEnso/barowatch-mcp)
 
+## Video Walkthroughs
+
+Channel: [BaroWatch on YouTube (`@BaroWatchApp`)](https://www.youtube.com/channel/UClLEThwRglDhJ7dhdsioT0Q)
+
+- [Best Barometric Pressure App for Migraines 2027? (Live Test)](https://youtu.be/_PIUiwpZR7g) (full walkthrough of live 72-hour pressure-drop velocity forecasts and `.ics` alerts)
+- [Best Barometric Pressure Migraine Tools 2027 (No Apple Watch Needed)](https://youtu.be/r8yijQVsSmQ) (comparison of web, PWA, and calendar tools; BaroWatch is a standalone web and MCP radar, not an Apple Watch app)
+- [Why Your Weather App Misses Migraine Pressure Drops #shorts](https://youtube.com/shorts/fhW5Z2Gcg-s) (60-second Short explaining 6-hour drop velocity thresholds)
+
 ## File Inventory
 
 | File | Description |
