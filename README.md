@@ -32,6 +32,15 @@ Live CC BY 4.0 CSV API endpoint: `https://barowatch.com/api/research/barometric-
 | `inland_150_999m` (`150 to 999 m`) | 3 | 223.0 | 986.78 | 12.83 | 5 | 1 |
 | `coastal_lowland_lt150m` (`< 150 m`) | 8 | 47.6 | 1,007.55 | 19.14 | 10 | 9 |
 
+## Related Live Data, Guides & Remote MCP
+
+BaroWatch is a standalone web, API, and MCP barometric pressure radar (not an Apple Watch app).
+
+- Live research CSV endpoint: `https://barowatch.com/api/research/barometric-volatility.csv`
+- Pressure-drop guide: [Barometric Pressure Drop Thresholds](https://barowatch.com/guides/barometric-pressure-drop-threshold)
+- Live MCP & API documentation: [barowatch.com/docs](https://barowatch.com/docs)
+- Companion MIT MCP connector repo: [StoicEnso/barowatch-mcp](https://github.com/StoicEnso/barowatch-mcp)
+
 ## File Inventory
 
 | File | Description |
