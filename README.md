@@ -61,6 +61,16 @@ BaroWatch is a standalone web, API, and MCP barometric pressure radar (not an Ap
 - Live MCP & API documentation: [barowatch.com/docs](https://barowatch.com/docs)
 - Companion MIT MCP connector repo: [StoicEnso/barowatch-mcp](https://github.com/StoicEnso/barowatch-mcp)
 
+### Migraine Pressure & Calendar Alert Tools
+
+- Interactive 30-city `.ics` builder: [Migraine Pressure `.ics` Calendar Tool](https://barowatch.com/tools/migraine-pressure-ics-calendar)
+- Calendar feed setup guide: [Barometric Pressure Calendar `.ics` Feed Guide](https://barowatch.com/guides/barometric-pressure-calendar-ics-feed)
+- Live 26-city volatility study: [Barometric Volatility Index](https://barowatch.com/research/barometric-volatility-index)
+
+### Angler & Pre-Front Fishing Tools
+
+- Live pre-front bite windows: [Barometric Pressure Fishing Forecast](https://barowatch.com/fishing) (72-hour frontal timing, barometric delta tracking, wind, and cloud cover for charter captains and anglers)
+
 ## Official Mirrors
 
 - Kaggle (CC BY 4.0): [Barometric Pressure Volatility & ISA Dataset](https://www.kaggle.com/datasets/ihusan00/barometric-pressure-volatility-and-isa-dataset)
